@@ -28,3 +28,4 @@ df["Grade"]=df["Average"].apply(assingrad)
 subjects=["Math","Science","English","History","CS"]
 df["Passed"]=df[subjects].min(axis=1)>=40
 df["Status"]=df["Passed_All"].map({True: "PASS ", False: "FAIL"})
+
